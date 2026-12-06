@@ -1,0 +1,16 @@
+# 编译产物
+.build/
+build/
+*.elf
+*.map
+*.bin
+!firmware/**/*.csv
+
+# 临时音频
+*.wav
+
+# IDE/系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
