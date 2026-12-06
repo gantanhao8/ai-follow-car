@@ -1,0 +1,11 @@
+# ESP_SR 自定义分区表（含语音模型分区）
+# 用法：板型 ESP32S3 Dev Module + Partition Scheme=Custom + 本文件放 sketch 同目录自动生效
+# 注意：分区名必须是 "model"（sdkconfig 固定找这个名字）；模型文件 srmodels.bin 3.34MB，
+#       分区 0x340000=3.25MB 才装得下；模型数据需用 esptool 单独烧入 0x410000
+# Name,   Type, SubType, Offset,   Size,     Flags
+nvs,      data, nvs,     0x9000,   0x5000,
+otadata,  data, ota,     0xe000,   0x2000,
+app0,     app,  ota_0,   0x10000,  0x400000,
+model,    data, spiffs,  0x410000, 0x340000,
+# 2026-10-18 新增 coredump 分区（0x750000, 256KB）：panic 现场自动写入，事后插 USB 提取调用栈定位挂死
+coredump, data, coredump,0x750000, 0x40000,
