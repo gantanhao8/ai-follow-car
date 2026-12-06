@@ -35,7 +35,7 @@ Full docs are in Chinese (`README` below + `docs/`). Pull requests welcome.
 - 📡 **RC 遥控共存**：遥控器随时开机夺回手动控制（打杆即夺回）
 - 🔊 **中文语音回应**：Windows TTS 合成语音内嵌固件，喇叭播报（详见 [语音生成](#语音生成可选)）
 
-> 📹 演示视频：*(待补充链接)*
+> 📹 演示视频：[哔哩哔哩 · BV16RCMzSEHy](https://www.bilibili.com/video/BV16RCMzSEHy/)
 >
 > 🇨🇳 **国内访问提示**：GitHub 在国内网络下打开可能较慢或间歇失败——多试几次、换个网络（如手机热点）通常可以打开。打不开时可搜索本项目的 B 站演示视频简介获取帮助。
 
